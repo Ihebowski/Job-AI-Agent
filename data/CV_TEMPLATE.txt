@@ -1,0 +1,117 @@
+CV TEMPLATE FOR JOB AI AGENT
+===============================
+
+Place your actual CV in: data/cv.pdf (or .docx, .txt)
+
+For best AI parsing results, include:
+
+1. PERSONAL INFORMATION
+   - Full name
+   - Email
+   - Phone
+   - Location (City, Country)
+   - LinkedIn profile
+
+2. PROFESSIONAL SUMMARY
+   - Brief overview (2-3 sentences)
+   - Years of experience
+   - Main areas of expertise
+
+3. SKILLS (Most Important for Matching)
+   Primary Technical Skills:
+   - Python, JavaScript, Java, etc.
+   - Frameworks: Django, React, Spring, etc.
+   - Tools: Docker, Git, AWS, etc.
+   - Databases: PostgreSQL, MongoDB, etc.
+   
+   Secondary Skills:
+   - Additional technologies
+   - Methodologies (Agile, DevOps, etc.)
+   - Domain knowledge
+   
+   Soft Skills:
+   - Communication
+   - Problem-solving
+   - Team collaboration
+   - Leadership
+
+4. WORK EXPERIENCE
+   For each position, include:
+   - Job Title
+   - Company Name
+   - Duration (years/months)
+   - Key responsibilities and achievements
+   - Technologies used
+
+5. EDUCATION
+   - Degree(s)
+   - Institution
+   - Field of study
+   - Graduation year
+
+6. CERTIFICATIONS (if any)
+   - AWS Certified, etc.
+   - Professional certifications
+
+7. LANGUAGES
+   - English: Fluent/Native/Professional
+   - German: A1/A2/B1/B2/C1/C2
+   - Other languages
+
+8. JOB PREFERENCES (Optional but helpful)
+   - Preferred job titles
+   - Remote vs. On-site preference
+   - Willing to relocate: Yes/No
+   - Contract types: Full-time, Contract, Freelance
+   - Preferred industries
+
+TIP: The more detailed your CV, the better the AI can match you with relevant jobs!
+
+EXAMPLE STRUCTURE:
+==================
+
+John Developer
+Email: john@example.com | Phone: +49 123 456789
+Location: Berlin, Germany
+LinkedIn: linkedin.com/in/johndeveloper
+
+PROFESSIONAL SUMMARY
+Software Developer with 5 years of experience in backend development, 
+specializing in Python and Django. Strong problem-solving skills and 
+experience with cloud infrastructure.
+
+SKILLS
+Primary: Python, Django, PostgreSQL, Docker, AWS, REST APIs, Git
+Secondary: JavaScript, React, Redis, Celery, Linux, CI/CD
+Soft Skills: Team collaboration, Code review, Mentoring, Agile
+
+EXPERIENCE
+
+Senior Backend Developer | TechCorp GmbH | 2021-Present (3 years)
+- Developed microservices using Python and Django
+- Managed AWS infrastructure and deployments
+- Mentored junior developers
+- Technologies: Python, Django, PostgreSQL, Docker, AWS
+
+Backend Developer | StartupXYZ | 2019-2021 (2 years)
+- Built REST APIs for mobile applications
+- Implemented caching and optimization
+- Technologies: Python, Flask, Redis, PostgreSQL
+
+EDUCATION
+B.Sc. Computer Science | Technical University Berlin | 2015-2019
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Python Professional Certification
+
+LANGUAGES
+- English: Fluent
+- German: B2 (Professional)
+- Arabic: Native
+
+PREFERENCES
+- Open to: Backend Developer, Full Stack Developer, DevOps Engineer
+- Also interested in: IT Support, Technical Support (career flexibility)
+- Remote work: Preferred
+- Relocation: Open within Germany

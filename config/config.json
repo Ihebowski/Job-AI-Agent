@@ -1,0 +1,212 @@
+{
+  "discovery": {
+    "sources": {
+      "job_boards": {
+        "enabled": true,
+        "priority": 1,
+        "check_interval_hours": 12,
+        "boards": [
+          {
+            "name": "Indeed Germany",
+            "url": "https://de.indeed.com",
+            "search_path": "/jobs",
+            "enabled": true
+          },
+          {
+            "name": "StepStone",
+            "url": "https://www.stepstone.de",
+            "search_path": "/work",
+            "enabled": true
+          },
+          {
+            "name": "LinkedIn",
+            "url": "https://www.linkedin.com",
+            "search_path": "/jobs/search",
+            "enabled": true
+          },
+          {
+            "name": "WeAreDevelopers",
+            "url": "https://www.wearedevelopers.com",
+            "search_path": "/jobs",
+            "enabled": true
+          },
+          {
+            "name": "Arbeitnow",
+            "url": "https://www.arbeitnow.com",
+            "search_path": "/jobs",
+            "enabled": true
+          },
+          {
+            "name": "GermanTechJobs",
+            "url": "https://germantechjobs.de",
+            "search_path": "/jobs",
+            "enabled": true
+          }
+        ]
+      },
+      "company_pages": {
+        "enabled": false,
+        "priority": 3,
+        "check_interval_hours": 48,
+        "note": "Disabled by default - focus on job boards instead"
+      },
+      "rss_feeds": {
+        "enabled": true,
+        "priority": 2,
+        "check_interval_hours": 6
+      },
+      "apis": {
+        "enabled": true,
+        "priority": 2,
+        "check_interval_hours": 12
+      },
+      "serpapi": {
+        "enabled": true,
+        "priority": 1,
+        "check_interval_hours": 24,
+        "use_for_job_boards": true
+      }
+    },
+    "target_companies": [],
+    "rss_feeds": [
+      "https://stackoverflow.com/jobs/feed",
+      "https://news.ycombinator.com/rss"
+    ]
+  },
+  "cv_profile": {
+    "enabled": true,
+    "cv_path": "data/cv.pdf",
+    "profile_cache": "data/cv_profile.json",
+    "skills_extraction": {
+      "primary_skills": [],
+      "secondary_skills": [],
+      "soft_skills": [],
+      "certifications": [],
+      "years_of_experience": 0,
+      "education_level": "",
+      "languages": []
+    },
+    "job_preferences": {
+      "primary_roles": [
+        "Software Developer",
+        "Backend Developer",
+        "Full Stack Developer",
+        "Python Developer"
+      ],
+      "acceptable_roles": [
+        "IT Support",
+        "Systems Administrator",
+        "DevOps Engineer",
+        "Technical Support",
+        "IT Specialist"
+      ],
+      "min_match_score": 0.6,
+      "allow_related_roles": true,
+      "max_career_shift": 2
+    },
+    "search_queries": {
+      "auto_generate": true,
+      "custom_queries": []
+    }
+  },
+  "ai_integration": {
+    "provider": "ollama",
+    "ollama": {
+      "enabled": true,
+      "base_url": "http://localhost:11434",
+      "model": "tinyllama",
+      "note": "GPU: NVIDIA GeForce MX130 (2GB VRAM, Compute 5.0) - Modern models require Compute 6.0+. TinyLlama runs on CPU with partial GPU offloading for best compatibility."
+    },
+    "strategy_generation": {
+      "enabled": true,
+      "cache_strategies": true,
+      "revalidate_after_days": 30,
+      "max_retries": 3
+    },
+    "cv_parsing": {
+      "enabled": true,
+      "extract_skills": true,
+      "match_job_titles": true,
+      "analyze_experience": true
+    },
+    "job_matching": {
+      "enabled": true,
+      "use_semantic_matching": true,
+      "explain_matches": true
+    }
+  },
+  "scraping": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "timeout_seconds": 30,
+    "retry_attempts": 3,
+    "retry_delay_seconds": 5,
+    "politeness_delay_seconds": 2,
+    "respect_robots_txt": true,
+    "max_concurrent_requests": 3,
+    "use_playwright_for_js": true,
+    "save_raw_html": true
+  },
+  "classifier": {
+    "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "similarity_threshold": 0.35,
+    "use_regex_fast_path": true,
+    "use_llm_fallback": true,
+    "llm_fallback_threshold": 0.25,
+    "templates": {
+      "english_only": [
+        "fluent English required",
+        "English language proficiency",
+        "excellent English communication skills",
+        "native English speaker preferred",
+        "work in English-speaking environment",
+        "English is our company language"
+      ],
+      "german_required": [
+        "German language skills required",
+        "Deutschkenntnisse erforderlich",
+        "fließendes Deutsch",
+        "German proficiency mandatory",
+        "muss Deutsch sprechen",
+        "German native speaker"
+      ],
+      "both": [
+        "English and German required",
+        "bilingual English/German",
+        "both English and German skills",
+        "Englisch und Deutsch erforderlich"
+      ]
+    }
+  },
+  "deduplication": {
+    "similarity_threshold": 0.92,
+    "fuzzy_match_threshold": 85,
+    "content_hash_chars": 400
+  },
+  "storage": {
+    "sqlite_path": "data/jobs.db",
+    "google_sheet_name": "Job Listings",
+    "backup_enabled": true,
+    "backup_interval_hours": 24
+  },
+  "monitoring": {
+    "enable_telegram": false,
+    "enable_email": false,
+    "enable_web_dashboard": true,
+    "health_check_enabled": true,
+    "alert_on_quota_exhausted": true,
+    "alert_on_scraper_failures": true,
+    "alert_on_english_job_match": true,
+    "english_job_filters": {
+      "keywords": ["senior", "lead", "python", "AI", "machine learning"],
+      "exclude_keywords": ["junior", "intern"],
+      "remote_only": false
+    }
+  },
+  "filters": {
+    "min_posting_age_days": 0,
+    "max_posting_age_days": 30,
+    "excluded_domains": [],
+    "included_countries": ["Germany", "Remote"],
+    "job_types": ["full-time", "contract", "freelance"]
+  }
+}

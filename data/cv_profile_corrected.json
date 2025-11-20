@@ -1,0 +1,104 @@
+{
+  "personal": {
+    "name": "Iheb Barrah",
+    "email": "Iheb.barrah@gmail.com",
+    "phone": "+49 015510 805492",
+    "location": "Raunheim, Germany",
+    "linkedin": "https://linkedin.com/in/Ihebowski"
+  },
+  "summary": "Flutter Developer with 3+ years of experience building cross-platform mobile and web apps using Flutter, Firebase, and modern UI/UX practices. Strong focus on performance, usability, and responsive design. Seeking to contribute to innovative, English-speaking teams in Germany.",
+  "primary_skills": [
+    "Flutter",
+    "Dart",
+    "Firebase",
+    "Mobile Development",
+    "Web Development",
+    "Cross-platform Development",
+    "UI/UX Design",
+    "REST APIs",
+    "State Management",
+    "Git"
+  ],
+  "secondary_skills": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "MongoDB",
+    "Responsive Design",
+    "Performance Optimization",
+    "Agile Methodologies"
+  ],
+  "soft_skills": [
+    "Problem-solving",
+    "Team Collaboration",
+    "Communication",
+    "Attention to Detail",
+    "Self-motivated"
+  ],
+  "experience": [
+    {
+      "title": "Flutter Developer",
+      "company": "Various Projects",
+      "duration": "3+ years",
+      "responsibilities": [
+        "Building cross-platform mobile and web applications",
+        "Implementing modern UI/UX practices",
+        "Firebase integration and backend services",
+        "Performance optimization and responsive design",
+        "Collaborating with international teams"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Computer Science / Software Engineering",
+      "institution": "University/College",
+      "year": "2020",
+      "field": "Computer Science"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Fluent"
+    },
+    {
+      "language": "German",
+      "level": "Basic"
+    },
+    {
+      "language": "Arabic",
+      "level": "Native"
+    }
+  ],
+  "years_of_experience": 3,
+  "primary_job_titles": [
+    "Flutter Developer",
+    "Mobile Developer",
+    "Mobile Application Developer",
+    "Cross-platform Developer",
+    "Frontend Mobile Developer"
+  ],
+  "acceptable_job_titles": [
+    "Frontend Developer",
+    "Full Stack Developer",
+    "Software Developer",
+    "Web Developer",
+    "Mobile Engineer",
+    "Application Developer",
+    "UI Developer"
+  ],
+  "work_preferences": {
+    "remote": true,
+    "relocation": false,
+    "contract_type": ["full-time", "contract", "freelance"],
+    "preferred_industries": ["Tech", "Startups", "Software Development", "Mobile Apps", "E-commerce"]
+  },
+  "_metadata": {
+    "parsed_at": "2025-11-20T15:30:00.000000",
+    "cv_path": "data\\cv.pdf",
+    "parser_version": "1.0",
+    "manually_corrected": true
+  }
+}

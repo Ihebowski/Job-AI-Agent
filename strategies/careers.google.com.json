@@ -1,0 +1,26 @@
+{
+  "type": "google-careers",
+  "selectors": {
+    "title": [
+      "h2.gc-h3",
+      ".gc-job-title",
+      "h1",
+      "h2"
+    ],
+    "company": [
+      ".gc-company-name"
+    ],
+    "location": [
+      ".gc-location",
+      "[class*='location']"
+    ],
+    "description": [
+      ".gc-job-description",
+      "[class*='description']",
+      "main"
+    ]
+  },
+  "use_playwright": true,
+  "wait_selector": ".gc-card",
+  "validated": true
+}

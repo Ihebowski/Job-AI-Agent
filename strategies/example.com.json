@@ -1,0 +1,49 @@
+{
+  "_comment": "Example scraping strategy - copy this template for each domain",
+  "type": "custom",
+  "use_playwright": false,
+  "wait_selector": null,
+  "selectors": {
+    "title": [
+      "h1.job-title",
+      ".posting-headline h2",
+      "[data-qa='job-title']"
+    ],
+    "company": [
+      ".company-name",
+      "[data-company-name]",
+      ".employer-name"
+    ],
+    "location": [
+      ".location",
+      "[data-location]",
+      ".job-location"
+    ],
+    "description": [
+      ".job-description",
+      "[data-qa='job-description']",
+      "article.posting"
+    ],
+    "requirements": [
+      ".requirements",
+      "[data-qa='requirements']",
+      ".qualifications"
+    ],
+    "posted_date": [
+      ".posted-date",
+      "time[datetime]",
+      ".publish-date"
+    ],
+    "salary": [
+      ".salary",
+      "[data-salary]",
+      ".compensation"
+    ],
+    "employment_type": [
+      ".job-type",
+      "[data-employment-type]"
+    ]
+  },
+  "validated": true,
+  "notes": "Add any notes about this strategy, quirks of the site, etc."
+}

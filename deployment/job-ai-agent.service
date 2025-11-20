@@ -1,0 +1,21 @@
+[Unit]
+Description=Job AI Agent - Autonomous Job Hunter
+After=network.target
+
+[Service]
+Type=simple
+User=your_username
+WorkingDirectory=/path/to/Job-AI-Agent
+Environment="PATH=/path/to/Job-AI-Agent/.venv/bin"
+ExecStart=/path/to/Job-AI-Agent/.venv/bin/python src/main.py --continuous
+Restart=always
+RestartSec=10
+StandardOutput=append:/path/to/Job-AI-Agent/logs/systemd.log
+StandardError=append:/path/to/Job-AI-Agent/logs/systemd.error.log
+
+# Resource limits
+LimitNOFILE=4096
+MemoryMax=2G
+
+[Install]
+WantedBy=multi-user.target

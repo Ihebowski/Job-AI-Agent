@@ -1,0 +1,25 @@
+{
+  "type": "amazon-jobs",
+  "selectors": {
+    "title": [
+      "h1.title",
+      ".job-title",
+      "h1"
+    ],
+    "company": [
+      ".company-name"
+    ],
+    "location": [
+      ".location-label",
+      ".job-location"
+    ],
+    "description": [
+      ".job-description",
+      "[class*='description']",
+      "main"
+    ]
+  },
+  "use_playwright": true,
+  "wait_selector": "h1",
+  "validated": true
+}

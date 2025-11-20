@@ -1,0 +1,27 @@
+{
+  "type": "greenhouse",
+  "selectors": {
+    "title": [
+      "h1.app-title",
+      ".job-title",
+      "h1"
+    ],
+    "company": [
+      ".company-name",
+      "meta[property='og:site_name']"
+    ],
+    "location": [
+      ".location",
+      ".job-location",
+      "[class*='location']"
+    ],
+    "description": [
+      "#content",
+      ".job-description",
+      "[class*='description']"
+    ]
+  },
+  "use_playwright": true,
+  "wait_selector": ".app-title",
+  "validated": true
+}
